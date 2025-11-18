@@ -12,8 +12,5 @@ public class Azucarero {
     public void usarAzucar(int cucharadas) {
         cantidadAzucar -= cucharadas;
     }
-
-    public int getCantidadAzucar() {
-        return cantidadAzucar;
-    }
+    
 }
